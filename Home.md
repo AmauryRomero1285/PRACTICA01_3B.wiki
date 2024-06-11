@@ -1,0 +1,1 @@
+![logo UTXJ](https://www.google.com/url?sa=i&url=https%3A%2F%2Futxicotepec.edu.mx%2Fdirectorio-2%2F&psig=AOvVaw1F3KgvQdxC4ET_EZiSZWkW&ust=1718164389099000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNDx6qLT0oYDFQAAAAAdAAAAABAE)Welcome to the PRACTICA01_3B wiki!
